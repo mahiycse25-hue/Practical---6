@@ -1,0 +1,78 @@
+<html>
+<head>
+<title>MahaDBT Scholarship Form</title>
+</head>
+
+<body bgcolor="lightpink">
+
+<h2 align="center">MahaDBT Scholarship Form</h2>
+
+<form>
+
+<fieldset>
+<legend>Student Details</legend>
+
+Name: <input type="text" name="name"><br><br>
+
+Email: <input type="email" name="email"><br><br>
+
+Mobile No: <input type="text" name="mobile"><br><br>
+
+Application No: <input type="text" name="application"><br><br>
+
+Address: <input type="text" name="address"><br><br>
+
+
+
+Gender:
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<input type="radio" name="gender"> Other
+</fieldset>
+
+<br>
+
+<fieldset>
+<legend>Scholarship Details</legend>
+
+Course:
+<select>
+<option>Diploma</option>
+<option>B-Tech</option>
+<option>M-Tech</option>
+<option>BSc</option>
+<option>BCom</option>
+<option>BA</option>
+</select>
+
+<br><br>
+
+Category:
+<select>
+<option>SC</option>
+<option>ST</option>
+<option>OBC</option>
+<option>EBC</option>
+<option>Open</option>
+<option>NT</option>
+</select>
+
+<br><br>
+
+Documents Submitted:<br>
+<input type="checkbox"> Caste Validity<br>
+<input type="checkbox"> Non Criminal Certifiacte<br>
+<input type="checkbox"> Income Certificat<br>
+<input type="checkbox"> Caste Certifiacte<br>
+<input type="checkbox"> Collage fees Receipt<br>
+</fieldset>
+
+<br>
+
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+
+</form>
+
+</body>
+</html>
